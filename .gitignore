@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+*.user
+.vs/
+# prywatne pliki z danymi do testów (testy same je wykryją)
+tests/Szufladka.Tests/data/BazaElementow_*.xml

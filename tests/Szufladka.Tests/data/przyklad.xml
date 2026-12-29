@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<KatalogElektronika>
+  <BazaElementow_01.01.2026_12_00_00>
+    <ELEMENT>
+      <ID_BAZY>1</ID_BAZY>
+      <NAZWA>Rezystor</NAZWA>
+      <WARTOSC>10k</WARTOSC>
+      <OBUDOWA>0805</OBUDOWA>
+      <TYP_NAZWA>SMD</TYP_NAZWA>
+      <KATEGORIA_NAZWA>Pasywne</KATEGORIA_NAZWA>
+      <JEDNOSTKA>szt</JEDNOSTKA>
+      <ILOSC>100</ILOSC>
+      <CENA>0.02</CENA>
+      <STAN_MINIMALNY>20</STAN_MINIMALNY>
+      <LOKALIZACJA_NAZWA>Szuflada A1</LOKALIZACJA_NAZWA>
+    </ELEMENT>
+    <ELEMENT>
+      <ID_BAZY>2</ID_BAZY>
+      <NAZWA>Układ scalony</NAZWA>
+      <WARTOSC>NE555</WARTOSC>
+      <OBUDOWA>DIP8</OBUDOWA>
+      <TYP_NAZWA>Analogowy</TYP_NAZWA>
+      <KATEGORIA_NAZWA>Timer</KATEGORIA_NAZWA>
+      <JEDNOSTKA>szt</JEDNOSTKA>
+      <ILOSC>3</ILOSC>
+      <CENA>1.5</CENA>
+      <STAN_MINIMALNY>1</STAN_MINIMALNY>
+      <DOKUMENTACJA_LINK>https://www.ti.com/lit/ds/symlink/ne555.pdf</DOKUMENTACJA_LINK>
+      <KOMENTARZ>Klasyk &amp; zamiennik LM555</KOMENTARZ>
+    </ELEMENT>
+  </BazaElementow_01.01.2026_12_00_00>
+</KatalogElektronika>
