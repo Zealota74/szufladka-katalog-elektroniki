@@ -2,6 +2,7 @@
 
 Szufladka to prosty spis własnych części elektronicznych dla hobbystów i amatorów.
 Został w całości napisany przez Claude AI, jako prosty prompt odtworzenia działania programu oryginalnego, ale bez jego wad i z okrojoną funkcjonalnością dopasowaną do pomysłodawcy.
+Czytaj sekcję "Inspiracje".
 Odpowiada na pytania: co mam, ile tego jest, w jakiej obudowie i w którym pudełku leży.
 
 Są dwie wersje, które czytają ten sam plik XML:
@@ -70,9 +71,10 @@ Szczegóły: [instrukcja podglądu w przeglądarce](docs/przegladarka.md).
 
 ## Inspiracja
 
-Pomysł i układ okna są wzorowane na darmowym programie „Katalog Elektronika”.
-Szufladka jest niezależnym programem napisanym od nowa przy pomocy AI i nie zawiera kodu, grafik
-ani innych elementów tamtego programu.
+Pomysł i układ okna są wzorowane na darmowym programie „Katalog Elektronika”, dostępny pod adresem https://katalogelektronika.pl/
+Szufladka jest niezależnym programem napisanym od nowa przy pomocy AI i nie zawiera kodu, grafik ani innych elementów tamtego programu.
+Usuwa dwie utrudniające prace wady, czyli powolny interfejs przy dużej bazie danych oraz "crash" bazy przy zbyt długim komentarzu do elementu.
+Dodaje również wersję html do dowolnej przeglądarki internetowej w wersji "tylko do odczytu"
 
 ## Licencja
 
